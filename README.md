@@ -1,0 +1,1 @@
+A sleek and lightweight UI for the Career Ops project to help users automate job applications.

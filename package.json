@@ -1,0 +1,27 @@
+{
+  "name": "career-ops-ui",
+  "version": "0.1.0",
+  "private": true,
+  "description": "A sleek and lightweight UI for the Career Ops project",
+  "main": "dist-electron/main.js",
+  "scripts": {
+    "dev": "tsc -p electron && concurrently -k \"next dev\" \"wait-on http://localhost:3000 && cross-env ELECTRON_DEV=1 electron .\"",
+    "build": "next build && tsc -p electron",
+    "start": "electron ."
+  },
+  "dependencies": {
+    "next": "^16.4.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "concurrently": "^10.0.7",
+    "cross-env": "^10.1.0",
+    "electron": "^45.5.0",
+    "typescript": "^7.0.2",
+    "wait-on": "^9.5.1"
+  }
+}
