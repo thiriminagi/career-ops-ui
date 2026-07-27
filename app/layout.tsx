@@ -1,11 +1,12 @@
 import type { ReactNode } from 'react';
+import './globals.css';
 
-export const metadata = { title: 'Career Ops UI' };
+export const metadata = { title: 'Career Ops' };
 
 export default function RootLayout({ children }: { children: ReactNode }) {
   return (
-    <html lang="en">
-      <body style={{ fontFamily: 'system-ui, sans-serif', margin: 0 }}>{children}</body>
+    <html lang="en" className="dark">
+      <body>{children}</body>
     </html>
   );
 }
